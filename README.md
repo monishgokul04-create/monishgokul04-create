@@ -62,8 +62,8 @@ A data analysis project using Python, SQL, and Power BI.
 
 ## 🤝 Connect With Me
 
-- 💼 LinkedIn: Add your LinkedIn profile URL
-- 📧 Email: Add your professional email address
+- 💼 LinkedIn:linkedin.com/in/monish-s-58599035a/
+- 📧 Email: monishgokul04@gmail.com
 
 ---
 
